@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JEB - Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header>
+    <div class="logo">JEB</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HOME SECTION WITH ANIMATED BACKGROUND ========== -->
+  <section class="slides" id="home">
+    <!-- Animated gradient orbs for dynamic background -->
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    
+    <!-- Particle container for floating elements -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <!-- Dark overlay for better text contrast -->
+    <div class="overlay"></div>
+
+    <!-- Hero content -->
+    <div class="text">
+      <h1>Hello, I'm <span>JEB</span></h1>
+      <h2>I'm a <span>College Student</span></h2>
+      <p>I go to school to learn, not to find chix</p>
+      <a href="jeb.pdf" class="btn">Resume</a>
+
+      <div class="social-icons">
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://github.com/jebemit52/jeb7" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <p>Scroll Down</p>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION (FIXED - FULL HEIGHT) ========== -->
+  <section id="about">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="4.jpg" alt="JEB Profile">
+      </div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          I'm a person who is positive about every aspect of my life. There are many things I like to do, see, and experience. 
+          I am a hard-working and driven individual who isn't afraid to face a challenge. I'm passionate about my work and I know how to get the job done. 
+          I would describe myself as an open and honest person who doesn't believe in misleading other people and tries to be fair in everything I do.
+        </p>
+        <a href="#contact" class="about-btn">Let's Talk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills">
+    <div class="skills-section">
+      <h2>My Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-name">HTML</div>
+          <div class="skill-bar">
+            <div class="skill-fill html">90%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">CSS</div>
+          <div class="skill-bar">
+            <div class="skill-fill css">85%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-bar">
+            <div class="skill-fill js">75%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">React</div>
+          <div class="skill-bar">
+            <div class="skill-fill react">70%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">Python</div>
+          <div class="skill-bar">
+            <div class="skill-fill python">80%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">Git & GitHub</div>
+          <div class="skill-bar">
+            <div class="skill-fill git">85%</div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-name">UI / UX Design</div>
+          <div class="skill-bar">
+            <div class="skill-fill uiux">65%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION (2x2 GRID) ========== -->
+  <section id="gallery" class="gallery">
+    <h2>My <span>Gallery</span></h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="1.jpg" alt="Gallery Image 1">
+        <div class="gallery-overlay">
+          <p>Waterfall Adventure</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="2.jpg" alt="Gallery Image 2">
+        <div class="gallery-overlay">
+          <p>Fun Moments</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="3.jpg" alt="Gallery Image 3">
+        <div class="gallery-overlay">
+          <p>Nature Vibes</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="5.jpg" alt="Gallery Image 4">
+        <div class="gallery-overlay">
+          <p>Selfie Time</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p class="subtitle">I'll be glad to answer your questions!</p>
+    
+    <div class="contact-info">
+      <p><strong>Email:</strong> <a href="mailto:jebemit181@gmail.com">jebemit181@gmail.com</a></p>
+      <p><strong>Phone:</strong> 09269452208</p>
+      <p><strong>Location:</strong> Sacsac Bacong, Negros Oriental, Philippines</p>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form" action="mailto:jebemit181@gmail.com" method="POST" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ========== ENHANCED FOOTER ========== -->
+  <footer id="footer">
+    <!-- Animated background waves -->
+    <div class="footer-waves">
+      <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path fill="#00e5ff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+      </svg>
+      <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path fill="#00e5ff" fill-opacity="0.05" d="M0,192L48,176C96,160,192,128,288,128C384,128,480,160,576,186.7C672,213,768,235,864,224C960,213,1056,171,1152,154.7C1248,139,1344,149,1392,154.7L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <!-- Footer brand -->
+      <div class="footer-brand">
+        <h3>JEB</h3>
+        <p>Building the future, one line of code at a time.</p>
+      </div>
+
+      <!-- Quick links -->
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social media -->
+      <div class="footer-social">
+        <h4>Connect With Me</h4>
+        <div class="footer-socials">
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://github.com/jebemit52/jeb7" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Lawrence Euneil Caguioa.</p>
+      <p>Made with <i class="fas fa-heart"></i> and <i class="fas fa-coffee"></i></p>
+    </div>
+  </footer>
+
+</body>
+</html>
